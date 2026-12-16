@@ -1,0 +1,16 @@
+[package]
+name = "num2words"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+license = "MIT"
+authors = ["Bindles"]
+description = "Convert numbers to words in English, French, German and Spanish."
+repository = "https://github.com/Bindles/num2words"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/num2words"
+readme = "README.md"
+keywords = ["rustports", "rust", "python"]
+categories = ["development-tools"]
+
+[dependencies]
+thiserror = { version = "2" }
