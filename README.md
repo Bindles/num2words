@@ -147,7 +147,10 @@ cargo test --all-features
 
 The suite covers language parsing, builder defaults, pinned cardinals and
 ordinals in all four languages, boundaries, negatives, zero ordinals,
-ordinal numerals, range errors and invalid-ordinal errors.
+ordinal numerals, range errors and invalid-ordinal errors. It also scans a
+cross-language grid of cardinal and ordinal values to check that every output
+is non-empty (except the documented Spanish zero ordinal), trimmed and free of
+double spaces.
 
 ## License
 
